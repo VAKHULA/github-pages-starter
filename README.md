@@ -4,6 +4,8 @@
 
 Plain HTML. No libraries and no build step: Yarn is only used for the local dev server.
 
+**Live preview:** https://vakhula.github.io/github-pages-starter/
+
 ```
 index.html     home page
 404.html       "page not found" page

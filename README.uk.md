@@ -4,6 +4,8 @@
 
 Чистий HTML. Без бібліотек і без збирання: Yarn потрібен лише для локального dev-сервера.
 
+**Превʼю:** https://vakhula.github.io/github-pages-starter/
+
 ```
 index.html     головна сторінка
 404.html       сторінка «не знайдено»
