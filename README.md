@@ -63,6 +63,7 @@ git add -A && git commit -m "Describe the change" && git push
 
 ## Tips
 
+- **Different repository name:** the links in `404.html` point to `/github-pages-starter/`. Replace it with `/<repository>/`, or with `/` for a custom domain or a site at the root.
 - **Images:** put them next to the pages and use `<img src="photo.jpg" alt="…">`.
 - **Custom domain:** add a file named `CNAME` that contains the domain, for example `example.com`.
 - **Site at the root** `https://<username>.github.io/`: name the repository `<username>.github.io`.
